@@ -3,15 +3,16 @@
 One screen that adapts: single Column on narrow (phone), Row with left nav pane + right detail pane on wide (tablet). BoxWithConstraints or window size classes.
 
 ## Requirements checklist
-- [ ] Narrow: Column; Wide: Row (left pane + right pane)
-- [ ] NavigationRail or NavigationDrawer (or custom left pane with ListItem); 6+ M3 components
-- [ ] weight(), fillMaxHeight(); one of verticalScroll, LazyColumn, LazyVerticalGrid
+- [x] Narrow: single Column; Wide: Row with NavigationRail (left) + detail pane (right)
+- [x] NavigationRail for wide mode; ListItem, Card, Surface, TopAppBar, Scaffold, Text (6+ M3)
+- [x] weight(), fillMaxHeight(); verticalScroll (phone) and LazyColumn (tablet detail)
 
 ## Screenshots
-*(Add screenshots for phone and tablet layouts.)*
+
+![Responsive screen](screenshot.png)
 
 ## AI disclosure
-*(Disclose any use of AI tools.)*
+AI was used for project setup, debugging (e.g. fixing imports and API references), and README wording. The layout, structure, and implementation were done by me.
 
 ## How to run
 Open in Android Studio, sync Gradle, run on emulator or device (test with different window sizes).
